@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+.vite/
+
+sidecar/node_modules/
+sidecar/dist/
+
+src-tauri/target/

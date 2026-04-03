@@ -1,0 +1,299 @@
+:root {
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #0f172a;
+  background: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+.app-layout {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.top-bar h1 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.top-bar button {
+  border: 0;
+  border-radius: 8px;
+  background: #16a34a;
+  color: #f8fafc;
+  padding: 8px 14px;
+  font-weight: 600;
+}
+
+.top-bar > div {
+  display: flex;
+  gap: 8px;
+}
+
+.top-bar button:disabled {
+  opacity: 0.6;
+}
+
+.top-bar .btn-stop {
+  background: #dc2626;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 12px;
+  height: calc(100% - 56px);
+  padding: 12px;
+}
+
+.canvas-wrap {
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.panel {
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  background: #ffffff;
+  padding: 14px;
+  overflow: auto;
+}
+
+.panel h2 {
+  margin: 0 0 8px;
+  font-size: 14px;
+}
+
+.canvas-toolbar {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.canvas-toolbar label {
+  display: grid;
+  gap: 4px;
+  font-size: 12px;
+}
+
+.canvas-toolbar select,
+.canvas-toolbar button,
+.panel > label > select {
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-size: 12px;
+}
+
+.panel > label {
+  display: grid;
+  gap: 4px;
+  margin-bottom: 10px;
+  font-size: 12px;
+}
+
+.workflow-editor {
+  width: 100%;
+  min-height: 220px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 12px;
+  font-family: "Consolas", "Courier New", monospace;
+  resize: vertical;
+  margin-bottom: 10px;
+}
+
+.advanced-editor {
+  display: grid;
+  gap: 8px;
+  margin: 8px 0 10px;
+}
+
+.advanced-editor button {
+  border: 0;
+  border-radius: 8px;
+  background: #0f766e;
+  color: #f8fafc;
+  padding: 8px 10px;
+  font-weight: 600;
+}
+
+.auth-editor {
+  display: grid;
+  gap: 8px;
+  margin: 8px 0 10px;
+}
+
+.auth-editor label {
+  display: grid;
+  gap: 4px;
+  font-size: 12px;
+}
+
+.auth-editor input,
+.auth-editor textarea {
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-size: 12px;
+}
+
+.auth-editor textarea {
+  min-height: 64px;
+  resize: vertical;
+  font-family: "Consolas", "Courier New", monospace;
+}
+
+.auth-storage {
+  display: grid;
+  gap: 6px;
+}
+
+.auth-storage p {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.auth-storage-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 6px;
+}
+
+.auth-storage-row button,
+.auth-storage > button {
+  border: 0;
+  border-radius: 6px;
+  background: #0f766e;
+  color: #f8fafc;
+  font-size: 12px;
+  padding: 6px 8px;
+}
+
+.auth-preview {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #f8fafc;
+  padding: 8px;
+  font-size: 12px;
+}
+
+.auth-preview p {
+  margin: 0 0 4px;
+}
+
+.node-editor {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.node-editor label {
+  display: grid;
+  gap: 4px;
+  font-size: 12px;
+}
+
+.node-editor select,
+.node-data-editor {
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-size: 12px;
+}
+
+.node-data-editor {
+  min-height: 120px;
+  resize: vertical;
+  font-family: "Consolas", "Courier New", monospace;
+}
+
+.node-editor button {
+  border: 0;
+  border-radius: 8px;
+  background: #0f766e;
+  color: #f8fafc;
+  padding: 8px 10px;
+  font-weight: 600;
+}
+
+.node-editor-error {
+  margin: 0;
+  color: #b91c1c;
+  font-size: 12px;
+}
+
+.logs {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 8px;
+  background: #f8fafc;
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 12px;
+}
+
+.export-form {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.export-form label {
+  display: grid;
+  gap: 4px;
+  font-size: 12px;
+}
+
+.export-form input,
+.export-form select,
+.export-form textarea {
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-size: 12px;
+}
+
+.export-form textarea {
+  min-height: 72px;
+  resize: vertical;
+  font-family: "Consolas", "Courier New", monospace;
+}
+
+.export-form button {
+  border: 0;
+  border-radius: 8px;
+  background: #0f766e;
+  color: #f8fafc;
+  padding: 8px 10px;
+  font-weight: 600;
+}
+
+.mapping-errors {
+  margin: 0;
+  padding-left: 18px;
+  color: #b91c1c;
+  font-size: 12px;
+}
